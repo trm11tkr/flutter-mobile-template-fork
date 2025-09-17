@@ -48,10 +48,6 @@
   color: e261d6
   description: Application development
 
-- name: "@samples/github_app"
-  color: 73d994
-  description: samples github_app package
-
 - name: "@packages/application"
   color: 745f84
   description: packages application package
@@ -95,7 +91,3 @@
 - name: "@packages/utils/pagination"
   color: 5d7dbc
   description: packages utils pagination package
-
-- name: "@samples/webview"
-  color: c4de78
-  description: samples webview package

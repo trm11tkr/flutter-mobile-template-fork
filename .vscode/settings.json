@@ -1,9 +1,8 @@
-// GitHubのテンプレート機能使用してリポジトリを作った際に、このファイルのコメントは削除されます
 {
-  // NOTE: miseの自動構成で`.vscode/mise-tools`配下にシンボリックリンクを作成し、それをツールのパスとして利用する機能を有効にします
   "mise.configureExtensionsUseSymLinks": true,
-  // NOTE: miseの自動構成では、以下の拡張に関するパスを絶対パスで設定するため無効化
-  "mise.configureExtensionsAutomaticallyIgnoreList": ["dart-code.flutter"],
+  "mise.configureExtensionsAutomaticallyIgnoreList": [
+    "dart-code.flutter"
+  ],
   "bun.runtime": "${workspaceFolder}/.vscode/mise-tools/bun",
   "dart.flutterSdkPath": "~/.local/share/mise/installs/flutter/3.32.0-stable",
   "dart.sdkPath": "~/.local/share/mise/installs/flutter/3.32.0-stable/bin/dart",
@@ -14,17 +13,11 @@
     "pubspec.yaml": "pubspec.lock, pubspec_overrides.yaml",
     "package.json": "bun.lock"
   },
-  // GitHubのテンプレート機能使用してリポジトリを作った際に、
-  // copilotの設定は無効化されるように上書きするワークフローが実行されます
   "github.copilot.enable": {
-    "*": false,
-    "markdown": true,
-    "dart": true,
-    "json": true,
-    "yaml": true
+    "*": false
   },
-  "github.copilot.editor.enableCodeActions": true,
-  "github.copilot.editor.enableAutoCompletions": true,
+  "github.copilot.editor.enableCodeActions": false,
+  "github.copilot.editor.enableAutoCompletions": false,
   "npm.packageManager": "bun",
   "files.insertFinalNewline": true,
   "files.trimFinalNewlines": true,
@@ -35,7 +28,6 @@
     "https://raw.githubusercontent.com/invertase/melos/main/melos.yaml.schema.json": "melos.yaml"
   },
   "arb-editor.suppressedWarnings": [
-    // "@example": {} のようなメタデータがない場合の警告を無効化
     "missing_metadata_for_key"
   ]
 }

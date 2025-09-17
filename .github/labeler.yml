@@ -11,10 +11,6 @@ labels:
     files:
       - apps/app/.+
 
-  - label: "@samples/github_app"
-    files:
-      - samples/github_app/.+
-
   - label: "@packages/application"
     files:
       - packages/application/.+
@@ -58,7 +54,3 @@ labels:
   - label: "@packages/utils/pagination"
     files:
       - packages/utils/pagination/.+
-
-  - label: "@samples/webview"
-    files:
-      - samples/webview/.+

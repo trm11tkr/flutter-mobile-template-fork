@@ -1,4 +1,4 @@
-name: template_workspace
+name: flutter_mobile_template_fork
 environment:
   sdk: ^3.8.0
 
@@ -17,9 +17,6 @@ workspace:
   - packages/shared
   - packages/util_logic
   - packages/util_ui
-  # samples
-  - samples/github_app
-  - samples/webview
   # utils
   - packages/utils/pagination
 
@@ -106,12 +103,7 @@ melos:
         すべてのパッケージに `dart format` を実行します。
         自動生成されたコードは対象外になるように設定しています。
       exec: >-
-        find lib -name "*.dart"
-        -not -path "*/gen/*"
-        -not -name "*.g.dart"
-        -not -name "*.freezed.dart"
-        -not -name "*.gen.dart"
-        -not -name "*.g.theme.dart" | xargs dart format
+        find lib -name "*.dart" -not -path "*/gen/*" -not -name "*.g.dart" -not -name "*.freezed.dart" -not -name "*.gen.dart" -not -name "*.g.theme.dart" | xargs dart format
       packageFilters:
         dirExists: lib
     format:check:
@@ -119,12 +111,7 @@ melos:
         すべてのパッケージに `dart format --output=none --set-exit-if-changed` を実行します。
         自動生成されたコードは対象外になるように設定しています。
       exec: >-
-        find lib -name "*.dart"
-        -not -path "*/gen/*"
-        -not -name "*.g.dart"
-        -not -name "*.freezed.dart"
-        -not -name "*.gen.dart"
-        -not -name "*.g.theme.dart" | xargs dart format --output=none --set-exit-if-changed
+        find lib -name "*.dart" -not -path "*/gen/*" -not -name "*.g.dart" -not -name "*.freezed.dart" -not -name "*.gen.dart" -not -name "*.g.theme.dart" | xargs dart format --output=none --set-exit-if-changed
       packageFilters:
         dirExists: lib
 
